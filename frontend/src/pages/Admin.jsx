@@ -6,6 +6,7 @@ import "./Admin.css";
 const API_URL = import.meta.env.VITE_API_URL;
 
 function formatPrice(value) {
+  const number = Number(value) || 0;
   return value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 }
 
